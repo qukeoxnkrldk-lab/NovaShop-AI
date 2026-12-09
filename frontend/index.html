@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaShop AI | فروشگاه هوشمند</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>NovaShop <span>AI</span></h1>
+    <nav>
+        <a href="#products">محصولات</a>
+        <a href="#assistant">دستیار هوشمند</a>
+        <button id="cartButton">سبد خرید (<span id="cartCount">0</span>)</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>خرید هوشمند با Nova AI</h2>
+    <p>محصول مورد نظرت را پیدا کن و از دستیار هوشمند کمک بگیر.</p>
+    <input id="searchInput" placeholder="نام محصول را جستجو کن...">
+</section>
+
+<main>
+    <section id="products">
+        <h2>محصولات فروشگاه</h2>
+        <div id="productList" class="products"></div>
+    </section>
+
+    <section id="assistant">
+        <h2>دستیار هوشمند خرید 🤖</h2>
+        <div id="chatBox" class="chat-box">
+            <div class="bot-message">
+                سلام! من Nova AI هستم. چه محصولی می‌خواهی؟
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input id="chatInput" placeholder="پیامت را بنویس...">
+            <button id="sendButton">ارسال</button>
+        </div>
+    </section>
+
+    <section id="cart">
+        <h2>سبد خرید 🛒</h2>
+        <div id="cartItems"></div>
+        <h3>مجموع: <span id="totalPrice">0</span> تومان</h3>
+        <button id="checkoutButton">ثبت سفارش آزمایشی</button>
+    </section>
+</main>
+
+<footer>
+    <p>NovaShop AI - فروشگاه آزمایشی و آموزشی</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
